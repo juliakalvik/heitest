@@ -50,3 +50,15 @@ h1, p {
 p {
     width: 200px;
 }
+
+.navbar {
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+a {
+    text-decoration: none;
+    font-size: 34px;
+}
